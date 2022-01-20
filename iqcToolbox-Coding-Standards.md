@@ -8,7 +8,6 @@ This style guide should be followed for the `iqcToolbox`.  It is drawn in part f
 - Each m-file, at the end of the file, should include the file's revision history.
    - Each entry in the revision history should begin with a date, the author of the change and a method of contacting the author, and a brief one sentence description of the change.
    - If the revision history becomes very long, it may be truncated, with the oldest entry to the truncated history referring to a git commit hash from which the history succeeds. 
-   - It would be ideal to use a tool interfacing with git's commit history to auto-edit the revision history.
 
 # Comments
 - Comments should be used frequently, highlighting the "how" or "why" of the code over the "what"
