@@ -1,5 +1,5 @@
 # Introduction
-This style guide should be followed for the `iqcToolbox`.  It is drawn in part from [Richard Johnson's style guide](http://www.datatool.com/downloads/MatlabStyle2%20book.pdf) and [this wiki](https://sites.google.com/site/matlabstyleguidelines/home?authuser=0).
+This style guide should be followed for the `iqcToolbox`.  It is drawn in part from [Richard Johnson's style guide](https://www.mathworks.com/matlabcentral/fileexchange/46056-matlab-style-guidelines-2-0) and [this wiki](https://sites.google.com/site/matlabstyleguidelines/home?authuser=0).
 
 # Documentation
 - Each function should have a [help block](https://www.mathworks.com/help/matlab/matlab_prog/add-help-for-your-program.html) explaining the different call methods, the types and meanings of the input and output arguments, and the general purpose/workings of the function.
