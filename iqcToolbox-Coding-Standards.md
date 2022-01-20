@@ -5,7 +5,6 @@ This style guide should be followed for the `iqcToolbox`.  It is drawn in part f
 - Each function should have a [help block](https://www.mathworks.com/help/matlab/matlab_prog/add-help-for-your-program.html) explaining the different call methods, the types and meanings of the input and output arguments, and the general purpose/workings of the function.
   - Note that the help blocks of 2nd/3rd/4th/etc. functions in an m-file are not retrievable via MATLAB's `help` command.  Regardless, help blocks should be written out for those functions
   - In addition to the necessary components of a help block, the help blocks for classes should include a list of the member functions and member variables in that class.
-- Each m-file, immediately below the first help block, should include a license/disclosure statement 
 - Each m-file, at the end of the file, should include the file's revision history.
    - Each entry in the revision history should begin with a date, the author of the change and a method of contacting the author, and a brief one sentence description of the change.
    - If the revision history becomes very long, it may be truncated, with the oldest entry to the truncated history referring to a git commit hash from which the history succeeds. 
