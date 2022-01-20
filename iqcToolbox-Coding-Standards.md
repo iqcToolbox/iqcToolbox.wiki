@@ -48,7 +48,7 @@ This style guide should be followed for the `iqcToolbox`.  It is drawn in part f
 ## Functions
 - Functions should follow the camelBack convention (i.e. `processed_image = processImage(raw_image)`)
 - Avoid prefixing with "set" and "get" (set/get class methods are prepended with "set." or "get.")
-- Use "init" to prefix functions which initialize structures, parameters, etc. (e.g. `initProbParams`). Note that MATLAB syntax requires that a different naming convention for class constructors that precludes using the "init" prefix.
+- Use "init" to prefix functions which initialize structures, parameters, etc. (e.g. `initProbParams`).
 - Checks should be made to ensure the function name is not shadowing another function name
   - If shadowing is intentional, note it in the help block
 
@@ -63,7 +63,6 @@ This style guide should be followed for the `iqcToolbox`.  It is drawn in part f
 - Parameters should be described in structures, not arrays or cells (e.g. `param_solver.max_iteration = 1; param_solver.warm_start = true` instead of `param_solver{1} = {1}; param_solver{2} = true`)
 - When defining variables representing boolean information, use `true` or `false` rather than `1` or `0`
 - Long conditional expressions should be avoided; introduce meaningful temporary logical variables instead
-- Avoid defining the `if` clause with atypical cases (e.g. use `if (~error)` instead of `if (error)`)
 - Variables representing floating-points should always be defined with a period, followed or preceded by a 0 (e.g., `0.5` instead of `.5`, and `5.0` instead of `5`) 
 - Avoid global variables.
 - Initialize large or memory-intensive cells and arrays before defining their elements in loops:
